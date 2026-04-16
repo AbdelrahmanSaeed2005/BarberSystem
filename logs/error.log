@@ -1,0 +1,78 @@
+[22-Mar-2026 18:07:54 Africa/Cairo] PHP Warning:  Undefined variable $chart_data in C:\xampp\htdocs\project\BarberSystem\admin\reports.php on line 432
+[22-Mar-2026 18:07:54 Africa/Cairo] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\project\BarberSystem\admin\reports.php on line 432
+[22-Mar-2026 19:32:43 Africa/Cairo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '3-1-2026-03-22' for key 'unique_queue' in C:\xampp\htdocs\project\BarberSystem\barber\dashboard.php:164
+Stack trace:
+#0 C:\xampp\htdocs\project\BarberSystem\barber\dashboard.php(164): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\project\BarberSystem\barber\dashboard.php on line 164
+[22-Mar-2026 20:04:35 Africa/Cairo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number in C:\xampp\htdocs\project\BarberSystem\barber\customers.php:59
+Stack trace:
+#0 C:\xampp\htdocs\project\BarberSystem\barber\customers.php(59): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\project\BarberSystem\barber\customers.php on line 59
+[22-Mar-2026 20:05:11 Africa/Cairo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number in C:\xampp\htdocs\project\BarberSystem\barber\customers.php:59
+Stack trace:
+#0 C:\xampp\htdocs\project\BarberSystem\barber\customers.php(59): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\project\BarberSystem\barber\customers.php on line 59
+[22-Mar-2026 20:06:16 Africa/Cairo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number in C:\xampp\htdocs\project\BarberSystem\barber\customers.php:59
+Stack trace:
+#0 C:\xampp\htdocs\project\BarberSystem\barber\customers.php(59): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\project\BarberSystem\barber\customers.php on line 59
+[24-Mar-2026 19:34:26 Africa/Cairo] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\project\BarberSystem\config\config.php:21) in C:\xampp\htdocs\project\BarberSystem\sitemap.php on line 5
+[24-Mar-2026 19:34:26 Africa/Cairo] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\project\BarberSystem\config\config.php:21) in C:\xampp\htdocs\project\BarberSystem\sitemap.php on line 6
+[24-Mar-2026 19:37:28 Africa/Cairo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number in C:\xampp\htdocs\project\BarberSystem\includes\dashboard_data.php:25
+Stack trace:
+#0 C:\xampp\htdocs\project\BarberSystem\includes\dashboard_data.php(25): PDOStatement->execute(Array)
+#1 C:\xampp\htdocs\project\BarberSystem\barber\dashboard.php(24): getBarberDashboardBundle(Object(PDO), 3, '2026-03-24')
+#2 {main}
+  thrown in C:\xampp\htdocs\project\BarberSystem\includes\dashboard_data.php on line 25
+[24-Mar-2026 19:39:09 Africa/Cairo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number in C:\xampp\htdocs\project\BarberSystem\includes\dashboard_data.php:25
+Stack trace:
+#0 C:\xampp\htdocs\project\BarberSystem\includes\dashboard_data.php(25): PDOStatement->execute(Array)
+#1 C:\xampp\htdocs\project\BarberSystem\barber\dashboard.php(24): getBarberDashboardBundle(Object(PDO), 3, '2026-03-24')
+#2 {main}
+  thrown in C:\xampp\htdocs\project\BarberSystem\includes\dashboard_data.php on line 25
+[24-Mar-2026 19:40:24 Africa/Cairo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number in C:\xampp\htdocs\project\BarberSystem\includes\dashboard_data.php:25
+Stack trace:
+#0 C:\xampp\htdocs\project\BarberSystem\includes\dashboard_data.php(25): PDOStatement->execute(Array)
+#1 C:\xampp\htdocs\project\BarberSystem\barber\dashboard.php(24): getBarberDashboardBundle(Object(PDO), 1, '2026-03-24')
+#2 {main}
+  thrown in C:\xampp\htdocs\project\BarberSystem\includes\dashboard_data.php on line 25
+[24-Mar-2026 19:41:27 Africa/Cairo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number in C:\xampp\htdocs\project\BarberSystem\includes\dashboard_data.php:25
+Stack trace:
+#0 C:\xampp\htdocs\project\BarberSystem\includes\dashboard_data.php(25): PDOStatement->execute(Array)
+#1 C:\xampp\htdocs\project\BarberSystem\barber\dashboard.php(24): getBarberDashboardBundle(Object(PDO), 3, '2026-03-24')
+#2 {main}
+  thrown in C:\xampp\htdocs\project\BarberSystem\includes\dashboard_data.php on line 25
+[24-Mar-2026 19:51:35 Africa/Cairo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number in C:\xampp\htdocs\project\BarberSystem\includes\dashboard_data.php:25
+Stack trace:
+#0 C:\xampp\htdocs\project\BarberSystem\includes\dashboard_data.php(25): PDOStatement->execute(Array)
+#1 C:\xampp\htdocs\project\BarberSystem\barber\dashboard.php(24): getBarberDashboardBundle(Object(PDO), 3, '2026-03-24')
+#2 {main}
+  thrown in C:\xampp\htdocs\project\BarberSystem\includes\dashboard_data.php on line 25
+[24-Mar-2026 19:56:45 Africa/Cairo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number in C:\xampp\htdocs\project\BarberSystem\includes\dashboard_data.php:25
+Stack trace:
+#0 C:\xampp\htdocs\project\BarberSystem\includes\dashboard_data.php(25): PDOStatement->execute(Array)
+#1 C:\xampp\htdocs\project\BarberSystem\barber\dashboard.php(24): getBarberDashboardBundle(Object(PDO), 3, '2026-03-24')
+#2 {main}
+  thrown in C:\xampp\htdocs\project\BarberSystem\includes\dashboard_data.php on line 25
+[24-Mar-2026 20:00:43 Africa/Cairo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number in C:\xampp\htdocs\project\BarberSystem\includes\dashboard_data.php:25
+Stack trace:
+#0 C:\xampp\htdocs\project\BarberSystem\includes\dashboard_data.php(25): PDOStatement->execute(Array)
+#1 C:\xampp\htdocs\project\BarberSystem\barber\dashboard.php(24): getBarberDashboardBundle(Object(PDO), 3, '2026-03-24')
+#2 {main}
+  thrown in C:\xampp\htdocs\project\BarberSystem\includes\dashboard_data.php on line 25
+[24-Mar-2026 20:12:58 Africa/Cairo] PHP Warning:  Undefined array key "barbershop_id" in C:\xampp\htdocs\project\BarberSystem\barber\dashboard.php on line 21
+[24-Mar-2026 20:12:58 Africa/Cairo] PHP Fatal error:  Uncaught TypeError: getBarberDashboardBundle(): Argument #2 ($barbershop_id) must be of type int, null given, called in C:\xampp\htdocs\project\BarberSystem\barber\dashboard.php on line 24 and defined in C:\xampp\htdocs\project\BarberSystem\includes\dashboard_data.php:16
+Stack trace:
+#0 C:\xampp\htdocs\project\BarberSystem\barber\dashboard.php(24): getBarberDashboardBundle(Object(PDO), NULL, '2026-03-24')
+#1 {main}
+  thrown in C:\xampp\htdocs\project\BarberSystem\includes\dashboard_data.php on line 16
+[29-Mar-2026 04:18:15 Africa/Cairo] PHP Warning:  Undefined variable $chart_data in C:\xampp\htdocs\project\BarberSystem\admin\reports.php on line 427
+[29-Mar-2026 04:18:15 Africa/Cairo] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\project\BarberSystem\admin\reports.php on line 427
+[29-Mar-2026 04:18:34 Africa/Cairo] PHP Warning:  Undefined variable $chart_data in C:\xampp\htdocs\project\BarberSystem\admin\reports.php on line 422
+[29-Mar-2026 04:18:34 Africa/Cairo] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\project\BarberSystem\admin\reports.php on line 422
+[29-Mar-2026 04:20:11 Africa/Cairo] PHP Warning:  Undefined variable $chart_data in C:\xampp\htdocs\project\BarberSystem\admin\reports.php on line 416
+[29-Mar-2026 04:20:11 Africa/Cairo] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\project\BarberSystem\admin\reports.php on line 416

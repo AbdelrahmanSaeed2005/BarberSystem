@@ -1,0 +1,3 @@
+# منع الوصول المباشر إلى ملفات السجلات
+Order Deny,Allow
+Deny from all
